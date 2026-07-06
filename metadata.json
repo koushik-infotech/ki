@@ -1,0 +1,6 @@
+{
+  "name": "Koushik Infotech CMS",
+  "description": "Enterprise-grade Full-Stack CMS and Portal for Koushik Infotech, a leading custom Android and iOS mobile application development agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
